@@ -1,0 +1,125 @@
+
+body {
+    font-family: 'Roboto', sans-serif; 
+    background-color: #e0f8f7; 
+    color: #fff;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+/* Card Container for Layout */
+.card-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: flex-start;
+    max-width: 900px;
+    width: 100%;
+}
+
+/* Individual Card Styling */
+.card {
+    background-color: #393f46; 
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5); 
+    width: 100%;
+    max-width: 400px; 
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header Styling */
+.card-header {
+    text-align: center;
+    padding: 15px 0;
+    margin-bottom: 10px;
+    position: relative;
+    z-index: 1; 
+}
+
+.card-header h2 {
+    font-size: 1.5em;
+    font-weight: 700;
+    margin: 0;
+    padding: 8px 30px;
+    border-radius: 50px; 
+    color: #000;
+    display: inline-block;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.basic-header h2 {
+    background: linear-gradient(to bottom, #f7d69d, #db8719);
+}
+
+.standard-header h2 {
+    
+    background: linear-gradient(to bottom, #fff0c7, #db8719);
+}
+
+/* Feature List Styling */
+.feature-list {
+    list-style: none;
+    padding: 0 30px 30px 30px;
+    margin: 0;
+    flex-grow: 1; 
+}
+
+.feature {
+    display: flex;
+    align-items: center;
+    padding: 10px 0;
+    font-size: 1.1em;
+    font-weight: 500;
+    line-height: 1.4;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1); 
+}
+
+.feature:last-child {
+    border-bottom: none;
+}
+
+/* Icon Styling */
+.icon {
+    font-size: 1.4em;
+    font-weight: 700;
+    margin-right: 15px;
+    width: 25px;
+    text-align: center;
+}
+
+.included-icon {
+    color: #5cb85c; 
+}
+.excluded-icon {
+    color: #d9534f; 
+}
+
+.excluded {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+
+/* Responsive Design: Stacking on smaller screens */
+@media (max-width: 768px) {
+    .card-container {
+        flex-direction: column;
+        align-items: center;
+        padding: 0;
+    }
+
+    .card {
+        margin-bottom: 20px;
+        max-width: 90%; /* Use more width on small screens */
+    }
+    
+    body {
+        padding: 20px 10px;
+    }
+}
